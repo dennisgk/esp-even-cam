@@ -1,0 +1,21 @@
+menu "ESP Even Cam"
+
+config OPENAI_API_KEY
+    string "OpenAI API key"
+    default ""
+    help
+        API key used for calls to https://api.openai.com/v1/responses.
+
+config OPENAI_MODEL
+    string "OpenAI model"
+    default "gpt-4.1-mini"
+
+config GLASSES_NAME_CONTAINS
+    string "BLE device name contains"
+    default "G1_"
+
+config EXTRA_PROMPT_DEFAULT
+    string "Default extra prompt"
+    default "response should be in text only format and terse"
+
+endmenu
